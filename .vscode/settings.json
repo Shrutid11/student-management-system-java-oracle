@@ -1,0 +1,8 @@
+{
+    "git.ignoreLimitWarning": true,
+    "java.project.sourcePaths": [],
+    "java.project.referencedLibraries": [
+        "lib\\ojdbc8.jar",
+        "c:\\Users\\SURUTI DHOTE\\Desktop\\Code Playground\\StudentManagementSystem\\lib\\ojdbc8.jar"
+    ]
+}
